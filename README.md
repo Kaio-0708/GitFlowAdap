@@ -704,3 +704,5 @@ Release
 ```
 
 Esse processo garante que todas as equipes tenham visibilidade do projeto, que as integrações ocorram de forma controlada e que a versão publicada tenha sido validada por todos os níveis de desenvolvimento e integração.
+
+Observação: As branches do repositório oficial estão nomeadas em letras minúsculas.
